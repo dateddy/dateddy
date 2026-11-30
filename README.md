@@ -1,6 +1,6 @@
 <div align="center">
 
-# Vũ Thành Đạt
+# Vu Thanh Dat
 
 **AI Engineer · Vietnamese NLP · RAG and multimodal systems**
 
